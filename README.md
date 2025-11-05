@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #  News Research & Q&A Tool (LangChain + Streamlit)
 
 An AI-powered research assistant that takes **news article URLs**, reads their content, and answers your questions about them using **LangChain**, **FAISS**, and **Hugging Face models**.
@@ -34,3 +35,7 @@ source .venv/bin/activate  # or .venv\Scripts\activate on Windows
 
 # 3️ Install dependencies
 pip install -r requirements.txt
+=======
+# news_research_tool
+This project is an AI-powered news research assistant that helps users quickly analyze and query news articles using Streamlit and LangChain.
+>>>>>>> 69d122d1e654f249236b04316ea58c9ff07c0ad2
