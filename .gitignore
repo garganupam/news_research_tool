@@ -1,0 +1,23 @@
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore FAISS index or pickle files
+*.pkl
+*.faiss
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment files
+.env
+
+# Ignore Streamlit cache
+.streamlit/
+
+# Ignore local lock and build files
+*.lock
