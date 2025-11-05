@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 #  News Research & Q&A Tool (LangChain + Streamlit)
 
 An AI-powered research assistant that takes **news article URLs**, reads their content, and answers your questions about them using **LangChain**, **FAISS**, and **Hugging Face models**.
